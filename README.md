@@ -254,7 +254,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-For support, email support@smartbillstudio.com or create an issue in the repository.
+For support, email riteshkumar123hi@gmail.com or create an issue in the repository.
 
 ---
 
